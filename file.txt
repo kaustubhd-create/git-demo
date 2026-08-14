@@ -1,5 +1,5 @@
 Good morning
-
+Welcome to a bright day
 function calculateTotal() { return 100; }
 Line added from FEATURE branch
 feature-conflict
